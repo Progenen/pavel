@@ -1,0 +1,131 @@
+.request {
+  position: relative;
+
+  &__content {
+    background-image: url("./img/request.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    overflow: visible;
+    margin-top: 83px;
+    margin-bottom: 80px;
+    box-shadow: 0 4px 71px 0 rgba(0, 0, 0, 0.11);
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 25px 100px;
+    padding-left: 106px;
+  }
+  &__form {
+    margin-top: 32px;
+    min-width: 672px;
+  }
+  &__title {
+    width: 100%;
+    margin-top: 56px;
+    font-weight: 700;
+    font-size: 40px;
+  }
+  &__inputs {
+    min-height: 62px;
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+  &__input {
+    border: 1px solid #c3c3c3;
+    border-radius: 10px;
+    padding: 16px 24px;
+    width: 47%;
+  }
+  .btn {
+    margin-top: 24px;
+    justify-content: center;
+    width: 100%;
+    padding: 33px 0;
+    box-shadow: 0 6px 0 0 #509a1b;
+    p {
+      font-weight: 700;
+      font-size: 24px;
+    }
+  }
+
+  &__checkbox {
+    display: inline-flex;
+    align-items: center;
+    margin: 24px 0 64px 0;
+    gap: 8px;
+    input[type="checkbox"] {
+      border-radius: 5px;
+      border: 1px solid #c3c3c3;
+    }
+    span {
+      font-weight: 400;
+      font-size: 16px;
+    }
+  }
+}
+
+@media (max-width: 1280px) {
+  .request {
+    &__content {
+      background-image: none;
+    }
+    .btn {
+      &__mobile {
+        display: flex;
+      }
+    }
+  }
+}
+
+@media (max-width: $tablet) {
+  .request {
+    &__content {
+      justify-content: center;
+      margin-top: 51px;
+      margin-bottom: 50px;
+      padding: 0 24px 0 24px;
+      border-radius: 5px 45px;
+    }
+    &__form {
+      margin-top: 41px;
+    }
+    &__inputs {
+      margin-top: 0;
+    }
+    &__title {
+      text-align: center;
+      font-size: 32px;
+    }
+  }
+}
+
+@media (max-width: $mobile) {
+  .request {
+    &__content {
+      margin-top: 30px;
+      margin-bottom: 30px;
+    }
+    &__title {
+      margin-top: 29px;
+      font-size: 24px;
+    }
+    &__form {
+      margin-top: 22px;
+      width: 100%;
+      min-width: 0;
+    }
+
+    &__input {
+      width: 100%;
+    }
+    .btn {
+      &__desktop {
+        display: inline-block;
+      }
+      p {
+        font-size: 18px;
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+.price {
+  margin-top: 100px;
+  &__text {
+    margin-top: 30px;
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 152%;
+  }
+  &__table {
+    margin-top: 50px;
+  }
+  .btn {
+    margin: 30px auto 0;
+  }
+}
+
+@media (max-width: $tablet) {
+  .price {
+    margin-top: 80px;
+    &__text {
+      margin-top: 40px;
+      font-size: 16px;
+      line-height: 150%;
+    }
+    &__table {
+      margin-top: 37px;
+      th:first-child,
+      td:first-child {
+        padding: 20px 24px;
+        width: 51%;
+      }
+      th:nth-child(2),
+      td:nth-child(2) {
+        padding: 20px 10px;
+        width: 22%;
+      }
+      th:nth-child(3),
+      td:nth-child(3) {
+        padding: 20px 10px;
+        width: 26%;
+      }
+    }
+    .btn {
+      width: 40%;
+      font-size: 21px;
+      height: 61px;
+    }
+  }
+}
+
+@media (max-width: $mobile) {
+  .price {
+    &__table {
+      th:first-child,
+      td:first-child {
+        padding: 20px 12px;
+        width: 60%;
+      }
+      th:nth-child(2),
+      td:nth-child(2) {
+        padding: 20px 2px;
+        width: 14%;
+      }
+      th:nth-child(3),
+      td:nth-child(3) {
+        padding: 20px 10px;
+        width: 26%;
+      }
+    }
+    .btn {
+      width: 50%;
+      font-size: 14px;
+      height: 46px;
+    }
+  }
+}

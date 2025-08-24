@@ -1,0 +1,146 @@
+.reports {
+  margin-top: 100px;
+
+  &__content {
+    padding: 56px 0;
+    padding-top: 0.1px;
+    height: 362px;
+    border-radius: 25px 100px;
+    box-shadow: 0 4px 71px 0 rgba(0, 0, 0, 0.11);
+
+    h2 {
+      margin-top: 56px;
+    }
+
+    p {
+      margin-top: 24px;
+      font-size: 21px;
+      line-height: 152%;
+      text-align: center;
+    }
+  }
+
+  &__buttons {
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  &__btn {
+    gap: 24px;
+    display: flex;
+    width: calc(24.968% - 15px);
+    border-radius: 10px 25px;
+    padding: 24px 36px;
+    box-shadow: none;
+    background: none;
+    border: none;
+    position: relative;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    color: transparent;
+    background: linear-gradient(360deg, #7abb4c 0%, #b4eb66 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    &--text {
+      display: flex;
+      text-align: left;
+      justify-self: center;
+      align-items: center;
+    }
+
+    &--img {
+      margin-left: 27px;
+    }
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      border-radius: 8px 23px;
+      border: 2px solid transparent;
+      background: linear-gradient(360deg, #7abb4c 0%, #b4eb66 100%) border-box;
+      -webkit-mask:
+        linear-gradient(#fff 0 0) padding-box,
+        linear-gradient(#fff 0 0);
+      -webkit-mask-composite: destination-out;
+      mask-composite: exclude;
+      z-index: -1;
+    }
+
+    &:hover {
+      opacity: 0.9;
+    }
+
+    &:active {
+      transform: translateY(1px);
+    }
+  }
+}
+
+@media (max-width: 1200px) {
+  .reports {
+    &__btn {
+      padding: 24px 8px;
+
+      &--img {
+        margin-left: 0;
+      }
+
+      &--text {
+        word-break: break-word;
+      }
+    }
+  }
+}
+
+@media (max-width: $tablet) {
+  .reports {
+    &__content {
+      height: 284px;
+      border-radius: 5px 65px;
+
+      h2 {
+        margin-top: 33px;
+      }
+
+      p {
+        font-size: 16px;
+        line-height: 150%;
+      }
+    }
+
+    &__btn {
+      width: calc(30% - 15px);
+    }
+  }
+}
+
+@media (max-width: $mobile) {
+  .reports {
+    &__content {
+      border-radius: 5px 50px;
+      padding: 32px 11px;
+      height: auto;
+
+      h2 {
+        margin-top: 0;
+      }
+    }
+
+    &__buttons {
+      gap: 4px;
+      flex-direction: column;
+    }
+
+    &__btn {
+      width: 100%;
+    }
+  }
+}

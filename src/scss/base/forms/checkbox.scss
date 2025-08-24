@@ -1,0 +1,54 @@
+.checkbox {
+	display: flex;
+	gap: rem(14);
+	align-items: center;
+	&__input {
+		position: relative;
+		width: rem(30);
+		height: rem(30);
+		min-width: rem(30);
+		min-height: rem(30);
+		border: 1px solid cl(gry);
+		border-radius: 5px;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+
+		input {
+			position: absolute;
+			width: 100%;
+			height: 100%;
+			opacity: 0;
+			cursor: pointer;
+
+			&:checked + label {
+				opacity: 1;
+				transform: translateY(0);
+			}
+		}
+
+		label {
+			font-size: 0;
+			opacity: 0;
+			transform: translateY(-2px);
+			transition: all 0.3s ease;
+			background-image: url('../img/icons/checkbox-mark.svg');
+			background-size: cover;
+			background-repeat: no-repeat;
+			background-position: center;
+			width: rem(17.5);
+			height: rem(12);
+		}
+	}
+
+	&__text {
+		font-size: rem(16);
+		a {
+			display: inline;
+			text-decoration: none;
+			&:hover {
+				text-decoration: underline;
+			}
+		}
+	}
+}

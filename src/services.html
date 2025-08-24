@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  @@include('html/_head.htm',{ "title":"HomePage" })
+
+  <body>
+    <div class="wrapper">
+      @@include('components/header/header.html',{})
+      <main class="page"></main>
+
+      @@include('pages/services/catalog/index.html',{})
+      @@include('pages/services/contacts/index.html',{})
+      @@include('pages/services/request/index.html',{})
+      @@include('components/footer/footer.html',{})
+      @@include('html/_popup.htm',{})
+    </div>
+    @@include('html/_js.htm',{})
+  </body>
+</html>

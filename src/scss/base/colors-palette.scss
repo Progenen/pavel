@@ -1,0 +1,27 @@
+// ===============
+// colors palette
+// ===============
+
+$colors: (
+  "whte": #fff,
+  "blck": #464b53,
+  "textColor": #464b53,
+  "grn": #7ABB4C,
+  "blu": #3EA6F0, 
+  "gry": #C3C3C3,
+);
+
+$gradient: linear-gradient(360deg, #7ABB4C 0%, #B4EB66 100%);
+
+//========================================================================================================================================================
+
+:root {
+  @if $colors {
+    @each $key, $value in $colors {
+      --color-#{$key}: #{$value};
+      --color-#{$key}--rgb: #{hextorgb($value)};
+    }
+  }
+
+  --font-primary: #{$fontFamily};
+}

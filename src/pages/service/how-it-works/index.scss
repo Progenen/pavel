@@ -1,0 +1,156 @@
+.how-it-works {
+  margin-top: 100px;
+  .row {
+    margin-top: 50px;
+    flex-wrap: wrap;
+  }
+  &__items {
+    gap: 24px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  &__item {
+    flex: 1 1 calc(20% - 24px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    &:hover {
+      .how-it-works__smallCircle {
+        border-radius: 100%;
+        background: linear-gradient(360deg, #7abb4c 0%, #b4eb66 100%);
+      }
+
+      .how-it-works__img {
+        border-radius: 100%;
+        background: linear-gradient(360deg, #7abb4c 0%, #b4eb66 100%);
+      }
+    }
+  }
+
+  &__item-top {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  &__bigCircle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 201px;
+    height: 201px;
+    border-radius: 100%;
+    fill: var(--ffffff);
+    box-shadow: 0 13px 14px 0 rgba(0, 0, 0, 0.21);
+  }
+
+  &__img {
+    border-radius: 100%;
+    border: 1px dashed #464b53;
+    padding: 40px 40px;
+  }
+
+  &__line {
+    background: #ffffff;
+    width: 4px;
+    height: 36px;
+    margin-top: -1px;
+  }
+  &__smallCircle {
+    width: 40px;
+    height: 40px;
+    border-radius: 100%;
+    stroke-width: 4px;
+    stroke: var(--ffffff);
+    background: #464b53;
+
+    &--active {
+      border-radius: 100%;
+      width: 40px;
+      height: 40px;
+      background: linear-gradient(360deg, #7abb4c 0%, #b4eb66 100%);
+    }
+  }
+
+  &__text {
+    display: flex;
+    flex-direction: column;
+    p {
+      margin-top: 20px;
+      font-weight: 700;
+      font-size: 21px;
+      line-height: 114%;
+      text-align: center;
+    }
+
+    span {
+      margin-top: 10px;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 131%;
+      text-align: center;
+    }
+  }
+}
+
+@media (max-width: $tablet) {
+  .how-it-works {
+    margin-top: 80px;
+    &__item {
+      flex: 1 1 calc(33.333% - 24px);
+    }
+    &__bigCircle {
+      width: 146px;
+      height: 146px;
+    }
+    &__img {
+      padding: 32px;
+      img {
+        height: 40px;
+        width: 40px;
+      }
+    }
+    &__line {
+      width: 3px;
+      height: 27px;
+    }
+    &__smallCircle {
+      width: 29px;
+      height: 29px;
+    }
+    &__text {
+      p {
+        font-size: 18px;
+        line-height: 117%;
+      }
+      span {
+        font-size: 16px;
+        line-height: 131%;
+      }
+    }
+  }
+}
+
+@media (max-width: $mobile) {
+  .how-it-works {
+    margin-top: 50px;
+    .row {
+      margin-top: 30px;
+    }
+    &__item {
+      flex: 1 1 calc(50% - 24px);
+    }
+    &__text {
+      p {
+        font-size: 14px;
+        line-height: 129%;
+      }
+      span {
+        font-size: 13px;
+        line-height: 123%;
+      }
+    }
+  }
+}

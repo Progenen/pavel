@@ -1,0 +1,90 @@
+.price {
+  margin-top: 100px;
+  &__mobile {
+    display: none;
+  }
+  &__table {
+    margin-top: 40px;
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 700;
+    box-shadow: 0 4px 48px 0 rgba(0, 0, 0, 0.11);
+
+    th,
+    td {
+      padding: 20px 24px;
+      border: 1px solid #ccc;
+      width: calc(100% / 3);
+    }
+
+    td {
+      border-bottom: 1px solid #c8c8c8;
+    }
+
+    & .price__head--main {
+      background: #464b53;
+      color: #fff;
+    }
+  }
+  &__cell--price {
+    font-size: 21px;
+  }
+
+  &__note {
+    margin-top: 40px;
+    font-size: 21px;
+    line-height: 152%;
+    color: #464b53;
+  }
+
+  .btn {
+    max-width: rem(490);
+    width: 100%;
+  }
+}
+
+@media (max-width: $tablet) {
+  .price {
+    margin-top: 80px;
+    &__table {
+      margin-top: 30px;
+      font-size: 14px;
+    }
+    &__note {
+      margin-top: 50px;
+      font-size: 16px;
+      line-height: 150%;
+    }
+  }
+}
+
+@media (max-width: $mobile) {
+  .price {
+    margin-top: 50px;
+    &__table {
+      margin-top: 30px;
+      font-weight: 700;
+      font-size: 12px;
+      th:first-child {
+        padding: 20px 12px;
+        width: 35%;
+      }
+      th:nth-child(2) {
+        padding: 20px 2px;
+        width: 5%;
+      }
+      th:nth-child(3) {
+        padding: 20px 10px;
+        width: 65%;
+      }
+    }
+    &__cell--price {
+      font-size: 14px;
+    }
+    &__note {
+      font-size: 14px;
+    }
+  }
+}

@@ -1,0 +1,60 @@
+.lab-details {
+  margin-top: 100px;
+  &__item {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  &__items {
+    display: flex;
+    flex-direction: row;
+    img {
+      width: 40px;
+      height: 40px;
+      padding: 9.25px 5.75px;
+      border-radius: 31px;
+      background: linear-gradient(360deg, #7abb4c 0%, #b4eb66 100%);
+    }
+    p {
+      margin-left: 15px;
+      font-weight: 400;
+      font-size: 21px;
+      line-height: 152%;
+    }
+  }
+}
+
+@media (max-width: $tablet) {
+  .lab-details {
+    margin-top: 80px;
+    &__item {
+      margin-top: 30px;
+      gap: 16px;
+    }
+    &__items {
+      p {
+        font-size: 16px;
+        line-height: 150%;
+        margin-left: 10px;
+      }
+    }
+  }
+}
+
+@media (max-width: $mobile) {
+  .lab-details {
+    margin-top: 50px;
+    &__item {
+      margin-top: 30px;
+      gap: 16px;
+    }
+    &__items {
+      p {
+        font-size: 14px;
+        line-height: 150%;
+        margin-left: 10px;
+      }
+    }
+  }
+}

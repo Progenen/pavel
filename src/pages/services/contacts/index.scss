@@ -1,0 +1,91 @@
+.contacts {
+  h2 {
+    margin-top: 100px;
+  }
+  .row {
+    margin-top: 50px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .col {
+    margin-bottom: 30px;
+    width: 25%;
+
+    &__item {
+      display: flex;
+      align-items: center;
+      width: 100%;
+
+      .icon-circle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(360deg, #7abb4c 0%, #b4eb66 100%);
+        border-radius: 50%;
+        margin-right: 11px;
+        width: 89px;
+        height: 89px;
+      }
+
+      img {
+        width: 32px;
+        height: 32px;
+      }
+      p {
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 133%;
+      }
+    }
+  }
+}
+
+@media (max-width: $tablet) {
+  .contacts {
+    h2 {
+      margin-top: 80px;
+    }
+
+    .row {
+      margin-top: 40px;
+    }
+
+    .col {
+      width: 50%;
+      &__item {
+        p {
+          font-weight: 700;
+          font-size: 18px;
+          line-height: 133%;
+        }
+      }
+    }
+  }
+}
+@media (max-width: $mobile) {
+  .contacts {
+    h2 {
+      margin-top: 50px;
+    }
+    .row {
+      margin-top: 30px;
+    }
+    .col {
+      margin-bottom: 10px;
+      &__item {
+        .icon-circle {
+          width: 41px;
+          height: 41px;
+        }
+        img {
+          width: 16px;
+          height: 16px;
+        }
+        p {
+          font-size: 14px;
+          line-height: 150%;
+        }
+      }
+    }
+  }
+}

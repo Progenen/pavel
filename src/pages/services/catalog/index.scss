@@ -1,0 +1,20 @@
+.services {
+
+  @media (max-width: $mobile) {
+    .col {
+
+    }
+  }
+}
+
+@media (max-width: 375px) {
+  .services {
+    h2 {
+    }
+    .row {
+    }
+    .col {
+   
+    }
+  }
+}
